@@ -1,0 +1,87 @@
+{
+  "operators": [
+    {
+      "id": "tata-power",
+      "names": ["Tata Power", "Tata Power EZ Charge", "Tata Power DDL", "Tata Power Charging"],
+      "displayName": "Tata Power EZ Charge",
+      "androidPackage": "com.tatapower.ev",
+      "iosScheme": "tatapower://",
+      "playStoreUrl": "https://play.google.com/store/search?q=tata+power+ez+charge&c=apps",
+      "minWalletInr": 200,
+      "paymentMethods": ["UPI", "Card", "Wallet"],
+      "signupSteps": ["Download Tata Power EZ Charge", "Sign up with mobile OTP", "Add ₹200+ via UPI", "Scan QR or enter charger ID at station"]
+    },
+    {
+      "id": "statiq",
+      "names": ["Statiq", "STATIQ", "Statiq EV"],
+      "displayName": "Statiq",
+      "androidPackage": "com.statiq",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.statiq",
+      "minWalletInr": 100,
+      "paymentMethods": ["UPI", "Wallet"],
+      "signupSteps": ["Install Statiq app", "Register with phone", "Top up wallet via UPI", "Select station and start session"]
+    },
+    {
+      "id": "chargezone",
+      "names": ["ChargeZone", "Charge Zone", "Chargezone"],
+      "displayName": "ChargeZone",
+      "androidPackage": "com.chargezone",
+      "playStoreUrl": "https://play.google.com/store/search?q=chargezone+ev&c=apps",
+      "minWalletInr": 100,
+      "paymentMethods": ["UPI", "Wallet"],
+      "signupSteps": ["Install ChargeZone", "Create account", "Add money to wallet", "Start charge from app"]
+    },
+    {
+      "id": "jiobp",
+      "names": ["Jio-BP", "Jio BP", "Jio-BP Pulse", "Reliance BP"],
+      "displayName": "Jio-BP Pulse",
+      "playStoreUrl": "https://play.google.com/store/search?q=jiobp+pulse+ev&c=apps",
+      "minWalletInr": 200,
+      "paymentMethods": ["UPI", "Card"],
+      "signupSteps": ["Download Jio-BP Pulse", "Sign in with Jio number", "Link payment method", "Start session at charger"]
+    },
+    {
+      "id": "ather",
+      "names": ["Ather", "Ather Grid", "Ather Energy"],
+      "displayName": "Ather Grid",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.atherenergy.app",
+      "minWalletInr": 0,
+      "paymentMethods": ["UPI", "Card"],
+      "signupSteps": ["Ather app for Ather owners; public chargers may need Ather account", "Add payment in app", "Scan at station"]
+    },
+    {
+      "id": "zeon",
+      "names": ["Zeon", "Zeon Charging"],
+      "displayName": "Zeon Charging",
+      "playStoreUrl": "https://play.google.com/store/search?q=zeon+charging&c=apps",
+      "minWalletInr": 100,
+      "paymentMethods": ["UPI", "Wallet"],
+      "signupSteps": ["Install Zeon app", "Register", "Top up wallet", "Start charging"]
+    },
+    {
+      "id": "bolt",
+      "names": ["Bolt.Earth", "Bolt Earth", "Bolt"],
+      "displayName": "Bolt.Earth",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.revos.bolt.android",
+      "minWalletInr": 50,
+      "paymentMethods": ["UPI"],
+      "signupSteps": ["Install Bolt.Earth", "Sign up", "Pay per session via UPI"]
+    },
+    {
+      "id": "generic",
+      "names": ["Unknown Operator", "Generic", "Search chargers nearby on map"],
+      "displayName": "Operator app",
+      "playStoreUrl": "https://play.google.com/store/search?q=ev+charging+india&c=apps",
+      "minWalletInr": 0,
+      "paymentMethods": ["UPI", "App wallet"],
+      "signupSteps": ["Check signage at station for operator app", "Most stations need a wallet top-up via UPI", "Use Google Maps to find nearby alternatives"]
+    }
+  ],
+  "connectorAliases": {
+    "CCS2": ["CCS2", "CCS Combo 2", "Combo 2", "CCS"],
+    "Type 2": ["Type 2", "IEC 62196 Type 2", "Mennekes"],
+    "CHAdeMO": ["CHAdeMO", "CHAdeMO DC"],
+    "Bharat AC": ["Bharat AC", "Bharat AC001", "AC001"],
+    "GB/T": ["GB/T", "GB/T DC"]
+  }
+}

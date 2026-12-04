@@ -1,0 +1,74 @@
+{
+  "playbooks": [
+    {
+      "id": "delhi-jaipur",
+      "title": "Delhi → Jaipur",
+      "subtitle": "NH48 · ~280 km · Popular weekend route",
+      "origin": { "name": "New Delhi", "lat": 28.6139, "lng": 77.209 },
+      "destination": { "name": "Jaipur", "lat": 26.9124, "lng": 75.7873 },
+      "recommendedCarIds": ["tata-nexon-ev-max", "tata-nexon-ev", "mg-zs-ev", "hyundai-kona"],
+      "tips": [
+        "Charge to 80–90% before leaving Delhi NCR",
+        "Behror–Shahpura corridor has most DC options",
+        "Keep Statiq or Tata Power app ready with ₹300 wallet balance"
+      ],
+      "tags": ["highway", "weekend", "rajasthan"]
+    },
+    {
+      "id": "mumbai-pune",
+      "title": "Mumbai → Pune",
+      "subtitle": "Expressway · ~150 km",
+      "origin": { "name": "Mumbai", "lat": 19.076, "lng": 72.8777 },
+      "destination": { "name": "Pune", "lat": 18.5204, "lng": 73.8567 },
+      "recommendedCarIds": ["tata-nexon-ev", "tata-punch-ev", "mg-comet-ev", "citroen-ec3"],
+      "tips": [
+        "Expressway has limited mid-route DC — start with 70%+ if in smaller battery car",
+        "Khapoli and Lonavala area chargers are common backup stops",
+        "Monsoon reduces real range — plan extra 15% buffer"
+      ],
+      "tags": ["highway", "expressway", "maharashtra"]
+    },
+    {
+      "id": "bangalore-mysore",
+      "title": "Bengaluru → Mysuru",
+      "subtitle": "NH275 · ~145 km · Easy EV day trip",
+      "origin": { "name": "Bengaluru", "lat": 12.9716, "lng": 77.5946 },
+      "destination": { "name": "Mysuru", "lat": 12.2958, "lng": 76.6394 },
+      "recommendedCarIds": ["tata-nexon-ev-max", "byd-atto-3", "hyundai-creta-ev", "kia-ev6"],
+      "tips": [
+        "Most mid-size EVs can do this direct at 80% start",
+        "Ramanagara stretch has fast chargers if you need a top-up",
+        "Return trip: charge in Mysuru before heading back"
+      ],
+      "tags": ["highway", "day-trip", "karnataka"]
+    },
+    {
+      "id": "delhi-chandigarh",
+      "title": "Delhi → Chandigarh",
+      "subtitle": "NH44 · ~250 km",
+      "origin": { "name": "New Delhi", "lat": 28.6139, "lng": 77.209 },
+      "destination": { "name": "Chandigarh", "lat": 30.7333, "lng": 76.7794 },
+      "recommendedCarIds": ["tata-nexon-ev-max", "mahindra-xuv400", "byd-atto-3", "hyundai-kona"],
+      "tips": [
+        "Plan one DC stop near Karnal or Panipat for smaller batteries",
+        "NH44 dhabas near charging stops — good for meal breaks",
+        "Winter reduces range — use conservative mode in trip planner"
+      ],
+      "tags": ["highway", "north", "weekend"]
+    },
+    {
+      "id": "chennai-puducherry",
+      "title": "Chennai → Puducherry",
+      "subtitle": "ECR · ~160 km · Coastal route",
+      "origin": { "name": "Chennai", "lat": 13.0827, "lng": 80.2707 },
+      "destination": { "name": "Puducherry", "lat": 11.9416, "lng": 79.8083 },
+      "recommendedCarIds": ["tata-nexon-ev", "mg-zs-ev", "citroen-ec3", "tata-tiago-ev"],
+      "tips": [
+        "ECR has patchy DC coverage — verify stops on community tab",
+        "Start at 85%+ for Tiago/Punch sized batteries",
+        "Alternate via NH32 if ECR stops are reported closed"
+      ],
+      "tags": ["coastal", "tamil-nadu", "weekend"]
+    }
+  ]
+}

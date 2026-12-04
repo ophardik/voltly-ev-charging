@@ -1,0 +1,26 @@
+{
+  "currency": "INR",
+  "defaultAcRateInr": 12,
+  "defaultDcRateInr": 18,
+  "sessionFeeInr": 0,
+  "operators": {
+    "Tata Power": 18,
+    "ChargeZone": 16,
+    "Statiq": 17,
+    "Fortum": 19,
+    "Ather": 15,
+    "Jio-BP": 18,
+    "Shell Recharge": 20,
+    "BP Pulse": 19,
+    "Tesla": 22,
+    "ChargePoint": 17,
+    "EVgo": 18,
+    "Electrify America": 20,
+    "Blink": 15,
+    "Ionity": 24,
+    "Fastned": 22,
+    "Zeon": 16,
+    "Relux Electric": 17,
+    "GoEgo": 15
+  }
+}

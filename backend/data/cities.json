@@ -1,0 +1,34 @@
+{
+  "default": { "lat": 28.6139, "lng": 77.209, "name": "New Delhi" },
+  "popular": [
+    { "name": "Delhi", "lat": 28.6139, "lng": 77.209 },
+    { "name": "Mumbai", "lat": 19.076, "lng": 72.8777 },
+    { "name": "Bengaluru", "lat": 12.9716, "lng": 77.5946 },
+    { "name": "Hyderabad", "lat": 17.385, "lng": 78.4867 },
+    { "name": "Pune", "lat": 18.5204, "lng": 73.8567 },
+    { "name": "Jaipur", "lat": 26.9124, "lng": 75.7873 },
+    { "name": "Chennai", "lat": 13.0827, "lng": 80.2707 },
+    { "name": "Kolkata", "lat": 22.5726, "lng": 88.3639 },
+    { "name": "Goa", "lat": 15.2993, "lng": 74.124 },
+    { "name": "Ahmedabad", "lat": 23.0225, "lng": 72.5714 }
+  ],
+  "aliases": {
+    "delhi": { "lat": 28.6139, "lng": 77.209, "name": "Delhi" },
+    "new delhi": { "lat": 28.6139, "lng": 77.209, "name": "New Delhi" },
+    "mumbai": { "lat": 19.076, "lng": 72.8777, "name": "Mumbai" },
+    "bombay": { "lat": 19.076, "lng": 72.8777, "name": "Mumbai" },
+    "bengaluru": { "lat": 12.9716, "lng": 77.5946, "name": "Bengaluru" },
+    "bangalore": { "lat": 12.9716, "lng": 77.5946, "name": "Bengaluru" },
+    "chennai": { "lat": 13.0827, "lng": 80.2707, "name": "Chennai" },
+    "hyderabad": { "lat": 17.385, "lng": 78.4867, "name": "Hyderabad" },
+    "kolkata": { "lat": 22.5726, "lng": 88.3639, "name": "Kolkata" },
+    "calcutta": { "lat": 22.5726, "lng": 88.3639, "name": "Kolkata" },
+    "pune": { "lat": 18.5204, "lng": 73.8567, "name": "Pune" },
+    "jaipur": { "lat": 26.9124, "lng": 75.7873, "name": "Jaipur" },
+    "goa": { "lat": 15.2993, "lng": 74.124, "name": "Goa" },
+    "ahmedabad": { "lat": 23.0225, "lng": 72.5714, "name": "Ahmedabad" },
+    "noida": { "lat": 28.5355, "lng": 77.391, "name": "Noida" },
+    "gurgaon": { "lat": 28.4595, "lng": 77.0266, "name": "Gurgaon" },
+    "gurugram": { "lat": 28.4595, "lng": 77.0266, "name": "Gurugram" }
+  }
+}
